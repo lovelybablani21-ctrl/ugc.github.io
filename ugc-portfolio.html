@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creator Name | UGC Portfolio</title>
+<meta name="description" content="UGC short-form videos and product ads for brands. See sample work, rates and contact details.">
+<style>
+  :root { color-scheme: dark; --bg:#0b0f19; --card:#131a2a; --border:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --accent:#2563eb; --accent-hover:#1d4ed8; --highlight:#60a5fa; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; scroll-padding-top:1rem; }
+  body { font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; padding:0 1.25rem; }
+  .container { max-width:960px; margin:0 auto; }
+  a:focus-visible { outline:3px solid var(--highlight); outline-offset:3px; }
+
+  nav { display:flex; flex-wrap:wrap; gap:.5rem 1rem; justify-content:space-between; align-items:center; padding:1.25rem 0; border-bottom:1px solid var(--border); }
+  .logo { font-weight:800; font-size:1.2rem; letter-spacing:-.5px; }
+  .nav-links { display:flex; gap:1.25rem; }
+  .nav-links a { color:var(--muted); text-decoration:none; font-size:.95rem; padding:.35rem 0; }
+  .nav-links a:hover { color:var(--text); }
+
+  .hero { text-align:center; padding:4rem 0 3rem; }
+  .badge { display:inline-block; background:rgba(59,130,246,.15); color:var(--highlight); padding:.35rem .9rem; border-radius:999px; font-size:.85rem; font-weight:600; margin-bottom:1rem; }
+  h1 { font-size:clamp(2rem,5vw,3.25rem); line-height:1.15; margin-bottom:1rem; text-wrap:balance; }
+  .hero p { color:var(--muted); max-width:600px; margin:0 auto 2rem; font-size:1.1rem; }
+  .btn { display:inline-block; background:var(--accent); color:#fff; padding:.85rem 1.75rem; border-radius:10px; text-decoration:none; font-weight:600; }
+  .btn:hover { background:var(--accent-hover); }
+
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:1rem; margin-bottom:4rem; }
+  .card, .stat { background:var(--card); border:1px solid var(--border); border-radius:16px; }
+  .stat { padding:1.5rem; text-align:center; }
+  .stat strong { display:block; font-size:2rem; color:var(--highlight); }
+  .stat span, .sub { color:var(--muted); }
+
+  .section-title { font-size:1.75rem; text-align:center; margin-bottom:.5rem; }
+  .sub { text-align:center; margin-bottom:2.5rem; }
+  .grid { display:grid; gap:1.5rem; margin-bottom:4.5rem; }
+  .videos { grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),300px)); justify-content:center; }
+  .video { overflow:hidden; }
+  .frame { aspect-ratio:9/16; background:var(--border); display:flex; align-items:center; justify-content:center; color:var(--muted); text-align:center; }
+  .frame iframe { width:100%; height:100%; border:0; }
+  .info { padding:1rem; }
+  .info p { color:var(--muted); font-size:.85rem; }
+
+  .packages { grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); }
+  .pkg { padding:1.75rem; display:flex; flex-direction:column; align-items:flex-start; }
+  .popular { border-color:var(--highlight); }
+  .price { font-size:1.5rem; font-weight:700; color:var(--highlight); margin-bottom:1rem; }
+  .pkg ul { list-style:none; color:var(--muted); margin-bottom:1.5rem; }
+  .pkg li { margin-bottom:.5rem; }
+  .pkg li::before { content:"✓ " / ""; color:var(--highlight); font-weight:700; }
+  .pkg .btn { margin-top:auto; }
+
+  .contact { padding:2.5rem 1.5rem; text-align:center; }
+  .links { display:flex; flex-wrap:wrap; justify-content:center; gap:1rem; margin-top:1.5rem; }
+  .pill { background:var(--border); color:var(--text); padding:.7rem 1.25rem; border-radius:10px; text-decoration:none; overflow-wrap:anywhere; }
+  .pill:hover { background:var(--accent); }
+  footer { text-align:center; color:var(--muted); font-size:.85rem; padding:2rem 0; }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <nav aria-label="Main">
+    <div class="logo">YOURNAME.UGC</div>
+    <div class="nav-links"><a href="#work">Videos</a><a href="#packages">Packages</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <span class="badge">Available for brand deals</span>
+      <h1>Scroll-Stopping UGC Videos That Convert</h1>
+      <p>Hi, I'm [Your Name]. I create high-retention short-form videos and product showcases for social ads and organic growth.</p>
+      <a href="#contact" class="btn">Book a Project</a>
+    </header>
+
+    <!-- Use only numbers you can prove -->
+    <section class="stats" aria-label="Results">
+      <div class="stat"><strong>500K+</strong><span>Organic views</span></div>
+      <div class="stat"><strong>3.8%</strong><span>Average ad CTR</span></div>
+      <div class="stat"><strong>24–48h</strong><span>Turnaround</span></div>
+    </section>
+
+    <h2 id="work" class="section-title">Featured Videos</h2>
+    <p class="sub">A few styles I make for brands.</p>
+
+    <!--
+      To add a video, replace the "Video coming soon" text with ONE iframe:
+      YouTube Short: <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="Product demo" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe>
+      Google Drive:  <iframe src="https://drive.google.com/file/d/FILE_ID/preview" title="Product demo" loading="lazy" allowfullscreen></iframe>
+      (Drive sharing must be "Anyone with the link".)
+    -->
+    <section class="grid videos">
+      <article class="card video"><div class="frame">Video coming soon</div><div class="info"><h3>Hook + Product Demo</h3><p>Unboxing and key features in 25s</p></div></article>
+      <article class="card video"><div class="frame">Video coming soon</div><div class="info"><h3>Problem / Solution Ad</h3><p>Direct response style</p></div></article>
+      <article class="card video"><div class="frame">Video coming soon</div><div class="info"><h3>Voiceover Review</h3><p>Walkthrough with a call to action</p></div></article>
+    </section>
+
+    <h2 id="packages" class="section-title">Packages & Rates</h2>
+    <p class="sub">Bundles for single campaigns or monthly content.</p>
+
+    <section class="grid packages">
+      <article class="card pkg">
+        <h3>Starter Video</h3>
+        <div class="price">₹1,500 / $20</div>
+        <ul>
+          <li>1 vertical video (15–45 sec)</li>
+          <li>Scriptwriting and hook research</li>
+          <li>Captions and sound design</li>
+          <li>1 free revision</li>
+        </ul>
+        <a class="btn" href="mailto:you@example.com?subject=Starter%20Video">Email about Starter</a>
+      </article>
+      <article class="card pkg popular">
+        <h3>Growth Bundle (Most Popular)</h3>
+        <div class="price">₹4,000 / $50</div>
+        <ul>
+          <li>3 vertical videos + 2 extra hooks</li>
+          <li>Full script and concepting</li>
+          <li>Raw footage included</li>
+          <li>48-hour delivery</li>
+        </ul>
+        <a class="btn" href="mailto:you@example.com?subject=Growth%20Bundle">Email about Growth</a>
+      </article>
+    </section>
+
+    <section id="contact" class="card contact">
+      <h2>Let's Work Together</h2>
+      <p style="color:var(--muted)">Reach out for custom bundles, scripts or campaigns.</p>
+      <div class="links">
+        <a href="mailto:you@example.com" class="pill">Email: you@example.com</a>
+        <a href="https://instagram.com/YOUR_HANDLE" target="_blank" rel="noopener noreferrer" class="pill">Instagram</a>
+        <a href="https://youtube.com/@YOUR_HANDLE" target="_blank" rel="noopener noreferrer" class="pill">YouTube</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Your Name, UGC Creator Portfolio</footer>
+</div>
+</body>
+</html>
